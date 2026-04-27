@@ -1,0 +1,102 @@
+# =============================================================================
+# .gitignore — macOS Python project
+# =============================================================================
+
+# ── macOS system files ────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
+ehthumbs.db
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── pyenv ─────────────────────────────────────────────────────────────────────
+.python-version
+
+# ── direnv ────────────────────────────────────────────────────────────────────
+.envrc
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# ── Jupyter / IPython ─────────────────────────────────────────────────────────
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ── IDEs & editors ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
+
+# ── Secrets & environment config ─────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+influx.env
+*.pem
+*.key
+secrets.json
+
+# ── Logs & databases ─────────────────────────────────────────────────────────
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+
+# ── Miscellaneous ─────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.orig
+
+# ── Optional local scheduling configs ───────────────────────────────────────
+ops/com.tcam*.plist

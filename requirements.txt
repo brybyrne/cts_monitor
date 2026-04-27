@@ -1,0 +1,4 @@
+pyats>=24.0
+genie>=24.0
+unicon>=24.0
+PyYAML>=6.0

@@ -1,0 +1,25 @@
+switches:
+  - name: switch-9300-a
+    model: 9300
+    host: 10.0.0.11
+    username: your-username
+    password: your-password
+    os: iosxe
+    protocol: ssh
+    port: 22
+  - name: switch-9300-b
+    model: 9300
+    host: 10.0.0.12
+    username: your-username
+    password: your-password
+    os: iosxe
+    protocol: ssh
+    port: 22
+  - name: switch-9400-a
+    model: 9400
+    host: 10.0.0.21
+    username: your-username
+    password: your-password
+    os: iosxe
+    protocol: ssh
+    port: 22
