@@ -1,3 +1,6 @@
+This script addresses a specific use case of monitoring for TCAM exhaustion for networks leveraging Cisco Security Group Tags. To date Cisco's management platforms do not collect these metrics. The script retrieves TCAM stats for SGT bindings, security acls, and IP bindings. 
+
+
 # PyATS Command Collector
 
 Python utility to connect to Cisco switches, parse command output with PyATS/Genie, and optionally write structured JSON.
